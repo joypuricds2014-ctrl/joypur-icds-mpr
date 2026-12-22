@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MPR (Monthly Progress Report) - Joypur ICDS Project, Purulia</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js"></script>
+  <style>
+    :root {
+      --primary: #0f4c81;
+      --accent: #0d9488;
+      --bg: #eef2f6;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --danger: #b91c1c;
+    }
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, "Noto Sans Bengali", sans-serif; }
+    body { margin: 0; background: var(--bg); color: var(--text); }
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: #fff; padding: 16px 20px; display: flex; align-items: center; gap: 14px;
+      box-shadow: 0 4px 12px rgba(15, 76, 129, 0.25);
+    }
+    header img {
+      width: 58px; height: 58px; border-radius: 50%; background: #fff; padding: 3px; object-fit: contain;
+    }
+    header h1 { margin: 0; font-size: 1.25rem; }
+    header p { margin: 3px 0 0; font-size: 0.9rem; opacity: 0.94; }
+    .container { max-width: 1120px; margin: 20px auto; padding: 0 14px 50px; }
+    .card {
+      background: var(--card); border-radius: 14px; padding: 20px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06); margin-bottom: 18px;
+    }
+    .card h2 {
+      margin: 0 0 14px; font-size: 1.08rem; color: var(--primary);
+      border-bottom: 2px solid #e2e8f0; padding-bottom: 8px;
+    }
+    .stepper { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 16px; }
+    .step-pill {
+      padding: 6px 11px; border-radius: 999px; font-size: 0.78rem; font-weight: 600;
+      background: #e2e8f0; color: #334155; cursor: pointer;
+    }
+    .step-pill.active { background: var(--primary); color: #fff; }
+    .vertical-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+    .meta-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    .horizontal-row {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 12px;
+      background: #f8fafc; padding: 14px; border-radius: 10px; border: 1px solid #e2e8f0;
+    }
+    label { display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 5px; line-height: 1.35; }
+    input, select {
+      width: 100%; padding: 9px 11px; border: 1px solid var(--border);
+      border-radius: 8px; font-size: 0.94rem; background: #fff;
+    }
+    input[readonly] { background: #f1f5f9; color: #334155; font-weight: 600; }
+    .hint { font-size: 0.78rem; color: var(--muted); margin-top: 4px; }
+    .actions { display: flex; justify-content: space-between; gap: 10px; margin-top: 18px; flex-wrap: wrap; }
+    button {
+      border: none; border-radius: 9px; padding: 11px 18px; font-weight: 600;
+      cursor: pointer; font-size: 0.95rem;
+    }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-secondary { background: #e2e8f0; color: #0f172a; }
+    .btn-success { background: var(--accent); color: #fff; }
+    .error { color: var(--danger); font-size: 0.9rem; margin-top: 10px; font-weight: 600; }
+    .hidden { display: none; }
+    .badge {
+      display: inline-block; background: #e0f2fe; color: #0369a1;
+      padding: 2px 8px; border-radius: 6px; font-size: 0.75rem; margin-right: 6px;
+    }
+    .summary-table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 0.86rem; }
+    .summary-table th, .summary-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; }
+    .summary-table th { background: #f1f5f9; }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="ICDS Logo" onerror="this.style.display='none'" />
+    <div>
+      <h1>MPR (Monthly Progress Report)</h1>
+      <p>Joypur ICDS Project, Purulia • 8 Sectors • 174 AWCs • সব সংখ্যাসূচক ঘর পূরণ বাধ্যতামূলক (ন্যূনতম 0)</p>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="stepper" id="stepper"></div>
+
+    <!-- Step 0: AWC Auto-Fill -->
+    <section class="card step-panel" data-step="0">
+      <h2>AWC নির্বাচন ও তথ্য (Auto-Fill: A to F)</h2>
+      <div class="meta-grid">
+        <div>
+          <label for="reportMonth">Report Month *</label>
+          <input type="month" id="reportMonth" required />
+        </div>
+        <div>
+          <label for="awc11Select">AWC 11 Digit Code নির্বাচন করুন *</label>
+          <select id="awc11Select" required>
+            <option value="">-- Select AWC (Code / Name) --</option>
+          </select>
+        </div>
+        <div>
+          <label for="metaAwcCode">AWC CODE (Auto)</label>
+          <input type="text" id="metaAwcCode" readonly />
+        </div>
+        <div>
+          <label for="metaSector">Sector (Auto)</label>
+          <input type="text" id="metaSector" readonly />
+        </div>
+        <div>
+          <label for="metaAwcName">AWC Name (Auto)</label>
+          <input type="text" id="metaAwcName" readonly />
+        </div>
+        <div>
+          <label for="metaAww">AWW Name (Auto)</label>
+          <input type="text" id="metaAww" readonly />
+        </div>
+        <div>
+          <label for="metaCharge">Present Charge (Auto)</label>
+          <input type="text" id="metaCharge" readonly />
+        </div>
+      </div>
+      <div id="err0" class="error"></div>
+      <div class="actions">
+        <span></span>
+        <button type="button" class="btn-primary" onclick="nextFrom(0)">Next: Section 1 →</button>
+      </div>
+    </section>
+
+    <!-- Dynamic Section Panels -->
+    <div id="sectionPanels"></div>
+
+    <!-- Final Review, PDF & Submit -->
+    <section class="card step-panel hidden" data-step="99">
+      <h2>Final Review, PDF Save & Approval</h2>
+      <p>প্রথমে আপনার তথ্য দেখে নিন। <b>Save PDF</b> বাটনে ক্লিক করে PDF সেভ করতে পারেন, তারপর <b>Approve & Final Submit</b> ক্লিক করলে অনুমোদনের পর তথ্য মাসভিত্তিক Google Sheet-এ জমা হবে।</p>
+      <div id="summaryContainer"></div>
+      <div id="errFinal" class="error"></div>
+      <div class="actions">
+        <button type="button" class="btn-secondary" onclick="goStep(TOTAL_STEPS)">← Back</button>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <button type="button" class="btn-secondary" onclick="downloadPDF()">Save PDF</button>
+          <button type="button" class="btn-success" onclick="confirmAndSubmit()">Approve & Final Submit</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="awc_data.js"></script>
+  <script src="form_schema.js"></script>
+  <script>
+    // Google Apps Script Web App URL ekhane paste korben
+    const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzbmI5tLRepksqfEzw65KZuYUJwA8fuX6RovNz5fPbNo2Xth1s9HlvmHBMEeKpPEmwu/exec";
+
+    // Build logical UI steps:
+    // Step 0 = AWC Select
+    // Step 1 = Section 1 (vertical)
+    // Step 2 = Section 2 (vertical)
+    // Step 3 = Section 3 to 8 (separate titles, horizontal single-line data collection)
+    // Steps 4..8 = Section 9..13
+    const UI_STEPS = [];
+    if (FORM_SECTIONS.length >= 13) {
+      UI_STEPS.push({ label: "Section 1", sections: [FORM_SECTIONS[0]], layout: "vertical" });
+      UI_STEPS.push({ label: "Section 2", sections: [FORM_SECTIONS[1]], layout: "vertical" });
+      UI_STEPS.push({ label: "Sec 3–8", sections: FORM_SECTIONS.slice(2, 8), layout: "horizontal-group" });
+      for (let i = 8; i < FORM_SECTIONS.length; i++) {
+        UI_STEPS.push({ label: `Section ${i + 1}`, sections: [FORM_SECTIONS[i]], layout: "vertical" });
+      }
+    }
+    const TOTAL_STEPS = UI_STEPS.length;
+    let currentStep = 0;
+
+    function renderField(f) {
+      if (f.type === "select") {
+        const opts = f.options.map(o => `<option value="${o}">${o}</option>`).join("");
+        return `
+          <div>
+            <label for="${f.id}"><span class="badge">${f.colLetter}</span>${f.label} *</label>
+            <select id="${f.id}" required>
+              <option value="">-- নির্বাচন করুন --</option>
+              ${opts}
+            </select>
+          </div>`;
+      }
+      if (f.type === "tel") {
+        return `
+          <div>
+            <label for="${f.id}"><span class="badge">${f.colLetter}</span>${f.label} *</label>
+            <input type="tel" id="${f.id}" maxlength="10" placeholder="10-digit mobile number" required />
+          </div>`;
+      }
+      if (f.type === "text") {
+        return `
+          <div>
+            <label for="${f.id}"><span class="badge">${f.colLetter}</span>${f.label}</label>
+            <input type="text" id="${f.id}" placeholder="লিখুন (যদি থাকে)" />
+          </div>`;
+      }
+      return `
+        <div>
+          <label for="${f.id}"><span class="badge">${f.colLetter}</span>${f.label} *</label>
+          <input type="number" id="${f.id}" min="0" step="1" placeholder="0" required />
+        </div>`;
+    }
+
+    function init() {
+      const m = document.getElementById("reportMonth");
+      const d = new Date();
+      m.value = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}`;
+
+      const sel = document.getElementById("awc11Select");
+      AWC_MASTER_DATA.forEach(item => {
+        const opt = document.createElement("option");
+        opt.value = item.awc11 || item.awcCode;
+        opt.textContent = `${item.awc11} | ${item.awcName} (${item.sector})`;
+        sel.appendChild(opt);
+      });
+
+      sel.addEventListener("change", () => {
+        const found = AWC_MASTER_DATA.find(x => (x.awc11 || x.awcCode) === sel.value);
+        document.getElementById("metaAwcCode").value = found ? found.awcCode : "";
+        document.getElementById("metaSector").value = found ? found.sector : "";
+        document.getElementById("metaAwcName").value = found ? found.awcName : "";
+        document.getElementById("metaAww").value = found ? found.aww : "";
+        document.getElementById("metaCharge").value = found ? found.presentCharge : "";
+      });
+
+      const container = document.getElementById("sectionPanels");
+      UI_STEPS.forEach((st, idx) => {
+        const stepNum = idx + 1;
+        const el = document.createElement("section");
+        el.className = "card step-panel hidden";
+        el.dataset.step = stepNum;
+
+        let innerHtml = "";
+        if (st.layout === "horizontal-group") {
+          innerHtml = st.sections.map(sec => `
+            <div style="margin-bottom:18px;">
+              <h2>${sec.title}</h2>
+              <div class="horizontal-row">
+                ${sec.fields.map(renderField).join("")}
+              </div>
+            </div>
+          `).join("");
+        } else {
+          const sec = st.sections[0];
+          innerHtml = `
+            <h2>${sec.title}</h2>
+            <div class="vertical-grid">
+              ${sec.fields.map(renderField).join("")}
+            </div>
+          `;
+        }
+
+        el.innerHTML = `
+          ${innerHtml}
+          <div id="err${stepNum}" class="error"></div>
+          <div class="actions">
+            <button type="button" class="btn-secondary" onclick="goStep(${stepNum - 1})">← Previous</button>
+            <button type="button" class="btn-primary" onclick="nextFrom(${stepNum})">
+              ${stepNum === TOTAL_STEPS ? "Review & PDF →" : "Next Section →"}
+            </button>
+          </div>
+        `;
+        container.appendChild(el);
+      });
+
+      renderStepper();
+    }
+
+    function renderStepper() {
+      const stepper = document.getElementById("stepper");
+      const items = [
+        { lbl: "AWC Info", step: 0 },
+        ...UI_STEPS.map((s, i) => ({ lbl: s.label, step: i + 1 })),
+        { lbl: "Submit", step: 99 }
+      ];
+      stepper.innerHTML = items.map(it =>
+        `<div class="step-pill ${currentStep === it.step ? "active" : ""}" onclick="goStep(${it.step})">${it.lbl}</div>`
+      ).join("");
+    }
+
+    function goStep(step) {
+      document.querySelectorAll(".step-panel").forEach(p => {
+        p.classList.toggle("hidden", Number(p.dataset.step) !== step);
+      });
+      currentStep = step;
+      renderStepper();
+      if (step === 99) buildSummary();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function nextFrom(step) {
+      const errEl = document.getElementById(`err${step}`);
+      errEl.textContent = "";
+
+      if (step === 0) {
+        if (!document.getElementById("reportMonth").value || !document.getElementById("awc11Select").value) {
+          errEl.textContent = "Report Month এবং AWC Code অবশ্যই নির্বাচন করুন।";
+          return;
+        }
+        goStep(1);
+        return;
+      }
+
+      const st = UI_STEPS[step - 1];
+      for (const sec of st.sections) {
+        for (const f of sec.fields) {
+          const val = document.getElementById(f.id).value.trim();
+          if (f.type === "tel") {
+            if (!/^\d{10}$/.test(val)) {
+              errEl.textContent = `${f.colLetter}: সঠিক 10-digit মোবাইল নম্বর দিন।`;
+              return;
+            }
+          } else if (f.type === "select") {
+            if (!val) {
+              errEl.textContent = `${f.colLetter}: "${f.label}" নির্বাচন করুন।`;
+              return;
+            }
+          } else if (f.type === "number") {
+            if (val === "" || Number.isNaN(Number(val)) || Number(val) < 0) {
+              errEl.textContent = `${f.colLetter}: ফাঁকা রাখা যাবে না — অন্তত 0 বসাতে হবে।`;
+              return;
+            }
+          }
+        }
+      }
+      goStep(step + 1 <= TOTAL_STEPS ? step + 1 : 99);
+    }
+
+    function collectPayload() {
+      const selVal = document.getElementById("awc11Select").value;
+      const meta = AWC_MASTER_DATA.find(x => (x.awc11 || x.awcCode) === selVal) || {};
+      const values = [];
+      const pairs = [];
+      FORM_SECTIONS.forEach(sec => {
+        sec.fields.forEach(f => {
+          const el = document.getElementById(f.id);
+          const v = el ? el.value.trim() : "";
+          values.push(f.type === "number" ? Number(v || 0) : v);
+          pairs.push({ col: f.colLetter, label: f.label, value: v });
+        });
+      });
+      return {
+        reportMonth: document.getElementById("reportMonth").value.replace("-", "_"),
+        meta,
+        values,
+        pairs
+      };
+    }
+
+    function buildSummary() {
+      const p = collectPayload();
+      const rows = p.pairs.map(x => `<tr><td>${x.col}</td><td>${x.label}</td><td><b>${x.value}</b></td></tr>`).join("");
+      document.getElementById("summaryContainer").innerHTML = `
+        <p><b>Month:</b> ${p.reportMonth} | <b>Sector:</b> ${p.meta.sector || ""} | <b>AWC:</b> ${p.meta.awcName || ""} (${p.meta.awc11 || ""})</p>
+        <p><b>AWW:</b> ${p.meta.aww || ""} | <b>Present Charge:</b> ${p.meta.presentCharge || ""}</p>
+        <table class="summary-table">
+          <thead><tr><th>Col</th><th>Question</th><th>Answer</th></tr></thead>
+          <tbody>${rows}</tbody>
+        </table>
+      `;
+    }
+
+    function downloadPDF() {
+      const p = collectPayload();
+      const { jsPDF } = window.jspdf;
+      const doc = new jsPDF({ orientation: "portrait", unit: "mm", format: "a4" });
+      doc.setFontSize(13);
+      doc.text("MPR (Monthly Progress Report) - Joypur ICDS Project, Purulia", 14, 15);
+      doc.setFontSize(9);
+      doc.text(`Month: ${p.reportMonth} | Sector: ${p.meta.sector || ""}`, 14, 22);
+      doc.text(`AWC: ${p.meta.awcName || ""} | 11-Digit: ${p.meta.awc11 || ""} | AWW: ${p.meta.aww || ""}`, 14, 28);
+
+      const body = p.pairs.map(x => [x.col, x.label, String(x.value)]);
+      doc.autoTable({
+        startY: 33,
+        head: [["Col", "Field", "Value"]],
+        body,
+        styles: { fontSize: 7, cellPadding: 1.5 },
+        headStyles: { fillColor: [15, 76, 129] }
+      });
+      doc.save(`MPR_${p.meta.awc11 || p.meta.awcCode}_${p.reportMonth}.pdf`);
+    }
+
+    async function confirmAndSubmit() {
+      const errEl = document.getElementById("errFinal");
+      errEl.textContent = "";
+      const approved = window.confirm(
+        "Approval Message:
+আপনার দেওয়া সমস্ত তথ্য সঠিক কি না যাচাই করে নিন।
+OK ক্লিক করলে PDF সেভ হবে এবং মাসভিত্তিক Google Sheet-এ Final Submit হয়ে যাবে।"
+      );
+      if (!approved) return;
+
+      downloadPDF();
+
+      const payload = collectPayload();
+      try {
+        await fetch(APPS_SCRIPT_URL, {
+          method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            reportMonth: payload.reportMonth,
+            meta: payload.meta,
+            values: payload.values
+          })
+        });
+        alert("Final Submit সম্পন্ন হয়েছে! তথ্য মাসভিত্তিক Google Sheet-এ সেভ হয়ে গেছে।");
+      } catch (err) {
+        errEl.textContent = "Submit-e somossa hoyeche. Apps Script URL check korun.";
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>
