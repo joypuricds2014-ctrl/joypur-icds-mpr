@@ -1,5 +1,23 @@
 const AWC_MASTER_DATA = [
   {
+    "sl": 21,
+    "awcCode": "01",
+    "sector": "ROPO (02)",
+    "aww": "PRAMILA GOPE",
+    "presentCharge": "Main",
+    "awcName": "DAMRU",
+    "awc11": "19340120201"
+  },
+  {
+    "sl": 23,
+    "awcCode": "02",
+    "sector": "ROPO (02)",
+    "aww": "ROHINIBALA MAHATO",
+    "presentCharge": "Main",
+    "awcName": "DAMBERA",
+    "awc11": "19340120203"
+  },
+  {
     "sl": 1,
     "awcCode": "03",
     "sector": "SIDHI-JAMRA (01)",
@@ -25,6 +43,24 @@ const AWC_MASTER_DATA = [
     "presentCharge": "Main",
     "awcName": "MANTANR",
     "awc11": "19340120103"
+  },
+  {
+    "sl": 24,
+    "awcCode": "06",
+    "sector": "ROPO (02)",
+    "aww": "BHARATI SINGH MAHATO",
+    "presentCharge": "Main",
+    "awcName": "BHADUDIH",
+    "awc11": "19340120204"
+  },
+  {
+    "sl": 25,
+    "awcCode": "07",
+    "sector": "ROPO (02)",
+    "aww": "BHADU MAHATO",
+    "presentCharge": "Main",
+    "awcName": "AMIRDI",
+    "awc11": "19340120205"
   },
   {
     "sl": 4,
@@ -72,204 +108,6 @@ const AWC_MASTER_DATA = [
     "awc11": "19340120108"
   },
   {
-    "sl": 9,
-    "awcCode": "76",
-    "sector": "SIDHI-JAMRA (01)",
-    "aww": "SABITA RAJWAR",
-    "presentCharge": "Addl.",
-    "awcName": "LAYADIH",
-    "awc11": "19340120109"
-  },
-  {
-    "sl": 10,
-    "awcCode": "92",
-    "sector": "SIDHI-JAMRA (01)",
-    "aww": "SHIBANI MITRA MAJUMDER",
-    "presentCharge": "Main",
-    "awcName": "NARANDIH DHDKIDI",
-    "awc11": "19340120110"
-  },
-  {
-    "sl": 11,
-    "awcCode": "114",
-    "sector": "SIDHI-JAMRA (01)",
-    "aww": "JOSHODA GOPE",
-    "presentCharge": "Main",
-    "awcName": "KAKARA MUSLIMPARA",
-    "awc11": "19340120111"
-  },
-  {
-    "sl": 12,
-    "awcCode": "93",
-    "sector": "SIDHI-JAMRA (01)",
-    "aww": "PRATIMA MAHATO",
-    "presentCharge": "Main",
-    "awcName": "DHUMADIH",
-    "awc11": "19340120112"
-  },
-  {
-    "sl": 13,
-    "awcCode": "95",
-    "sector": "SIDHI-JAMRA (01)",
-    "aww": "BHABANI MAHATO",
-    "presentCharge": "Main",
-    "awcName": "BAIJANATHDIH",
-    "awc11": "19340120113"
-  },
-  {
-    "sl": 14,
-    "awcCode": "127",
-    "sector": "SIDHI-JAMRA (01)",
-    "aww": "SUMERA KHATUN",
-    "presentCharge": "Main",
-    "awcName": "JAMRA MASJIDKULI",
-    "awc11": "19340120114"
-  },
-  {
-    "sl": 15,
-    "awcCode": "126",
-    "sector": "SIDHI-JAMRA (01)",
-    "aww": "SABITA RAJWER",
-    "presentCharge": "Main",
-    "awcName": "BALITANR",
-    "awc11": "19340120115"
-  },
-  {
-    "sl": 16,
-    "awcCode": "124",
-    "sector": "SIDHI-JAMRA (01)",
-    "aww": "MEENA KEOT",
-    "presentCharge": "Main",
-    "awcName": "JELIADIH",
-    "awc11": "19340120116"
-  },
-  {
-    "sl": 17,
-    "awcCode": "123",
-    "sector": "SIDHI-JAMRA (01)",
-    "aww": "KOUSHALYA DAS",
-    "presentCharge": "Main",
-    "awcName": "BABUDIH",
-    "awc11": "19340120117"
-  },
-  {
-    "sl": 18,
-    "awcCode": "125",
-    "sector": "SIDHI-JAMRA (01)",
-    "aww": "PUSPABALA MAHATO",
-    "presentCharge": "Main",
-    "awcName": "SIDHI DURGAMELA",
-    "awc11": "19340120118"
-  },
-  {
-    "sl": 19,
-    "awcCode": "129",
-    "sector": "SIDHI-JAMRA (01)",
-    "aww": "UMA ROY",
-    "presentCharge": "Addl.",
-    "awcName": "KARKARA MINORITY",
-    "awc11": "19340120119"
-  },
-  {
-    "sl": 20,
-    "awcCode": "170",
-    "sector": "SIDHI-JAMRA (01)",
-    "aww": "PRATIMA MAHATO",
-    "presentCharge": "Addl.",
-    "awcName": "KARKARA-5",
-    "awc11": "19340120120"
-  },
-  {
-    "sl": 21,
-    "awcCode": "01",
-    "sector": "ROPO (02)",
-    "aww": "PRAMILA GOPE",
-    "presentCharge": "Main",
-    "awcName": "DAMRU",
-    "awc11": "19340120201"
-  },
-  {
-    "sl": 22,
-    "awcCode": "94",
-    "sector": "ROPO (02)",
-    "aww": "RADHIBALA MAHATO",
-    "presentCharge": "Main",
-    "awcName": "DAMRU-2",
-    "awc11": "19340120202"
-  },
-  {
-    "sl": 23,
-    "awcCode": "02",
-    "sector": "ROPO (02)",
-    "aww": "ROHINIBALA MAHATO",
-    "presentCharge": "Main",
-    "awcName": "DAMBERA",
-    "awc11": "19340120203"
-  },
-  {
-    "sl": 24,
-    "awcCode": "06",
-    "sector": "ROPO (02)",
-    "aww": "BHARATI SINGH MAHATO",
-    "presentCharge": "Main",
-    "awcName": "BHADUDIH",
-    "awc11": "19340120204"
-  },
-  {
-    "sl": 25,
-    "awcCode": "07",
-    "sector": "ROPO (02)",
-    "aww": "BHADU MAHATO",
-    "presentCharge": "Main",
-    "awcName": "AMIRDI",
-    "awc11": "19340120205"
-  },
-  {
-    "sl": 26,
-    "awcCode": "77",
-    "sector": "ROPO (02)",
-    "aww": "UMA ROY",
-    "presentCharge": "Main",
-    "awcName": "RAREKACHA",
-    "awc11": "19340120206"
-  },
-  {
-    "sl": 27,
-    "awcCode": "113",
-    "sector": "ROPO (02)",
-    "aww": "BABY CHANDRA",
-    "presentCharge": "Addl.",
-    "awcName": "DAMBERATANR",
-    "awc11": "19340120207"
-  },
-  {
-    "sl": 28,
-    "awcCode": "128",
-    "sector": "ROPO (02)",
-    "aww": "BHARATI SINGH MAHATO",
-    "presentCharge": "Addl.",
-    "awcName": "BHADUDIH M PARA",
-    "awc11": "19340120208"
-  },
-  {
-    "sl": 29,
-    "awcCode": "17",
-    "sector": "ROPO (02)",
-    "aww": "JAYANTI MAHATO",
-    "presentCharge": "Addl.",
-    "awcName": "ROPO DAK BANGLO",
-    "awc11": "19340120209"
-  },
-  {
-    "sl": 30,
-    "awcCode": "18",
-    "sector": "ROPO (02)",
-    "aww": "ANITA MAHATO",
-    "presentCharge": "Main",
-    "awcName": "ROPO-2",
-    "awc11": "19340120210"
-  },
-  {
     "sl": 31,
     "awcCode": "13",
     "sector": "ROPO (02)",
@@ -288,6 +126,15 @@ const AWC_MASTER_DATA = [
     "awc11": "19340120212"
   },
   {
+    "sl": 41,
+    "awcCode": "15",
+    "sector": "PUNDAG (03)",
+    "aww": "ANITA GOPE",
+    "presentCharge": "Main",
+    "awcName": "TALMU",
+    "awc11": "19340120301"
+  },
+  {
     "sl": 33,
     "awcCode": "16",
     "sector": "ROPO (02)",
@@ -297,76 +144,22 @@ const AWC_MASTER_DATA = [
     "awc11": "19340120213"
   },
   {
-    "sl": 34,
-    "awcCode": "132",
-    "sector": "ROPO (02)",
-    "aww": "MINAKSHI MAHATO",
-    "presentCharge": "Main",
-    "awcName": "ROPO M PARA",
-    "awc11": "19340120214"
-  },
-  {
-    "sl": 35,
-    "awcCode": "133",
-    "sector": "ROPO (02)",
-    "aww": "TAPATI CHATERJEE",
-    "presentCharge": "Main",
-    "awcName": "KACHAGORA",
-    "awc11": "19340120215"
-  },
-  {
-    "sl": 36,
-    "awcCode": "130",
-    "sector": "ROPO (02)",
-    "aww": "RUPALI CHTTARAJ",
-    "presentCharge": "Main",
-    "awcName": "BARAMALKA",
-    "awc11": "19340120216"
-  },
-  {
-    "sl": 37,
-    "awcCode": "116",
-    "sector": "ROPO (02)",
-    "aww": "SHIBANI KISKU",
-    "presentCharge": "Main",
-    "awcName": "ASHANIYA",
-    "awc11": "19340120217"
-  },
-  {
-    "sl": 38,
-    "awcCode": "96",
-    "sector": "ROPO (02)",
-    "aww": "SHIBANI KISKU",
-    "presentCharge": "Addl.",
-    "awcName": "KHERGORA",
-    "awc11": "19340120218"
-  },
-  {
-    "sl": 39,
-    "awcCode": "131",
+    "sl": 29,
+    "awcCode": "17",
     "sector": "ROPO (02)",
     "aww": "JAYANTI MAHATO",
-    "presentCharge": "Main",
-    "awcName": "BALI M PARA",
-    "awc11": "19340120219"
+    "presentCharge": "Addl.",
+    "awcName": "ROPO DAK BANGLO",
+    "awc11": "19340120209"
   },
   {
-    "sl": 40,
-    "awcCode": "171",
+    "sl": 30,
+    "awcCode": "18",
     "sector": "ROPO (02)",
     "aww": "ANITA MAHATO",
-    "presentCharge": "Addl.",
-    "awcName": "ROPO MUSLIM PARADIH",
-    "awc11": "19340120220"
-  },
-  {
-    "sl": 41,
-    "awcCode": "15",
-    "sector": "PUNDAG (03)",
-    "aww": "ANITA GOPE",
     "presentCharge": "Main",
-    "awcName": "TALMU",
-    "awc11": "19340120301"
+    "awcName": "ROPO-2",
+    "awc11": "19340120210"
   },
   {
     "sl": 42,
@@ -403,132 +196,6 @@ const AWC_MASTER_DATA = [
     "presentCharge": "Main",
     "awcName": "HATINADA",
     "awc11": "19340120305"
-  },
-  {
-    "sl": 46,
-    "awcCode": "78",
-    "sector": "PUNDAG (03)",
-    "aww": "MALATI MAHATO",
-    "presentCharge": "Main",
-    "awcName": "SINGHGHAGRA",
-    "awc11": "19340120306"
-  },
-  {
-    "sl": 47,
-    "awcCode": "79",
-    "sector": "PUNDAG (03)",
-    "aww": "LATIKA MAHATO",
-    "presentCharge": "Main",
-    "awcName": "SAHAJANANDA ASHRAM",
-    "awc11": "19340120307"
-  },
-  {
-    "sl": 48,
-    "awcCode": "80",
-    "sector": "PUNDAG (03)",
-    "aww": "SABITA HEMBRAM",
-    "presentCharge": "Main",
-    "awcName": "PIRI",
-    "awc11": "19340120308"
-  },
-  {
-    "sl": 49,
-    "awcCode": "97",
-    "sector": "PUNDAG (03)",
-    "aww": "DASHAMI MAHATO",
-    "presentCharge": "Main",
-    "awcName": "SHALAGRAM",
-    "awc11": "19340120309"
-  },
-  {
-    "sl": 50,
-    "awcCode": "98",
-    "sector": "PUNDAG (03)",
-    "aww": "KSHAMA MUKHERJEE",
-    "presentCharge": "Main",
-    "awcName": "BAGLATA",
-    "awc11": "19340120310"
-  },
-  {
-    "sl": 51,
-    "awcCode": "115",
-    "sector": "PUNDAG (03)",
-    "aww": "NILIMA CHATTARAJ",
-    "presentCharge": "Addl.",
-    "awcName": "BHAGUDIH",
-    "awc11": "19340120311"
-  },
-  {
-    "sl": 52,
-    "awcCode": "117",
-    "sector": "PUNDAG (03)",
-    "aww": "KALYANI MAHATAO",
-    "presentCharge": "Addl.",
-    "awcName": "CHHAKUDIH",
-    "awc11": "19340120312"
-  },
-  {
-    "sl": 53,
-    "awcCode": "134",
-    "sector": "PUNDAG (03)",
-    "aww": "KANIKA MAHATO",
-    "presentCharge": "Addl.",
-    "awcName": "PUNDAG BASTI",
-    "awc11": "19340120313"
-  },
-  {
-    "sl": 54,
-    "awcCode": "135",
-    "sector": "PUNDAG (03)",
-    "aww": "BELARANI MAHATO",
-    "presentCharge": "Main",
-    "awcName": "PALASHDIH",
-    "awc11": "19340120314"
-  },
-  {
-    "sl": 55,
-    "awcCode": "136",
-    "sector": "PUNDAG (03)",
-    "aww": "ALOKA MAHATO",
-    "presentCharge": "Main",
-    "awcName": "BADHADIH",
-    "awc11": "19340120315"
-  },
-  {
-    "sl": 56,
-    "awcCode": "137",
-    "sector": "PUNDAG (03)",
-    "aww": "MALATI MAHATO",
-    "presentCharge": "Main",
-    "awcName": "SINGH GHAGRA MAJHIPARA",
-    "awc11": "19340120316"
-  },
-  {
-    "sl": 57,
-    "awcCode": "138",
-    "sector": "PUNDAG (03)",
-    "aww": "NILIMA CHATTARAJ",
-    "presentCharge": "Main",
-    "awcName": "DARIKURI MAJHIPARA",
-    "awc11": "19340120317"
-  },
-  {
-    "sl": 58,
-    "awcCode": "28",
-    "sector": "PUNDAG (03)",
-    "aww": "CHINIMANI MAHATO",
-    "presentCharge": "Main",
-    "awcName": "SUSHNIDI",
-    "awc11": "19340120318"
-  },
-  {
-    "sl": 59,
-    "awcCode": "143",
-    "sector": "PUNDAG (03)",
-    "aww": "SAKUNTALA MAHATO",
-    "presentCharge": "Main",
-    "awcName": "KALYANPUR",
-    "awc11": "19340120319"
   },
   {
     "sl": 60,
@@ -576,6 +243,15 @@ const AWC_MASTER_DATA = [
     "awc11": "19340120405"
   },
   {
+    "sl": 58,
+    "awcCode": "28",
+    "sector": "PUNDAG (03)",
+    "aww": "CHINIMANI MAHATO",
+    "presentCharge": "Main",
+    "awcName": "SUSHNIDI",
+    "awc11": "19340120318"
+  },
+  {
     "sl": 65,
     "awcCode": "29",
     "sector": "GHAGHRA (04)",
@@ -610,114 +286,6 @@ const AWC_MASTER_DATA = [
     "presentCharge": "Main",
     "awcName": "JORROW",
     "awc11": "19340120409"
-  },
-  {
-    "sl": 69,
-    "awcCode": "81",
-    "sector": "GHAGHRA (04)",
-    "aww": "SHIKHA MAHATO",
-    "presentCharge": "Main",
-    "awcName": "KOSHANGI",
-    "awc11": "19340120410"
-  },
-  {
-    "sl": 70,
-    "awcCode": "82",
-    "sector": "GHAGHRA (04)",
-    "aww": "DIPALI MAHATO",
-    "presentCharge": "Main",
-    "awcName": "KAWAHARA",
-    "awc11": "19340120411"
-  },
-  {
-    "sl": 71,
-    "awcCode": "99",
-    "sector": "GHAGHRA (04)",
-    "aww": "CHANDANA MODAK",
-    "presentCharge": "Addl.",
-    "awcName": "UDAYPUR",
-    "awc11": "19340120412"
-  },
-  {
-    "sl": 72,
-    "awcCode": "100",
-    "sector": "GHAGHRA (04)",
-    "aww": "RADHIKA KUMAR",
-    "presentCharge": "Addl.",
-    "awcName": "DIMDIHA",
-    "awc11": "19340120413"
-  },
-  {
-    "sl": 73,
-    "awcCode": "118",
-    "sector": "GHAGHRA (04)",
-    "aww": "BABLI GORAIN",
-    "presentCharge": "Main",
-    "awcName": "SUSNIDI N PARA",
-    "awc11": "19340120414"
-  },
-  {
-    "sl": 74,
-    "awcCode": "119",
-    "sector": "GHAGHRA (04)",
-    "aww": "KABITA GOPE",
-    "presentCharge": "Main",
-    "awcName": "KALIKAPUR",
-    "awc11": "19340120415"
-  },
-  {
-    "sl": 75,
-    "awcCode": "139",
-    "sector": "GHAGHRA (04)",
-    "aww": "CHANDANA MODAK",
-    "presentCharge": "Main",
-    "awcName": "BANSHGARH",
-    "awc11": "19340120416"
-  },
-  {
-    "sl": 76,
-    "awcCode": "140",
-    "sector": "GHAGHRA (04)",
-    "aww": "PANCHAMI MAHATO",
-    "presentCharge": "Main",
-    "awcName": "SIMULTANR M PARA",
-    "awc11": "19340120417"
-  },
-  {
-    "sl": 77,
-    "awcCode": "141",
-    "sector": "GHAGHRA (04)",
-    "aww": "BANANI DAS",
-    "presentCharge": "Main",
-    "awcName": "HINJARI",
-    "awc11": "19340120418"
-  },
-  {
-    "sl": 78,
-    "awcCode": "142",
-    "sector": "GHAGHRA (04)",
-    "aww": "BABLI GORAIN",
-    "presentCharge": "Addl.",
-    "awcName": "RAMPUR",
-    "awc11": "19340120419"
-  },
-  {
-    "sl": 79,
-    "awcCode": "144",
-    "sector": "GHAGHRA (04)",
-    "aww": "ABALA MAHATO",
-    "presentCharge": "Main",
-    "awcName": "DAHIKURI",
-    "awc11": "19340120420"
-  },
-  {
-    "sl": 80,
-    "awcCode": "172",
-    "sector": "GHAGHRA (04)",
-    "aww": "KABITA SARKAR",
-    "presentCharge": "Addl.",
-    "awcName": "GARIATARH",
-    "awc11": "19340120421"
   },
   {
     "sl": 81,
@@ -792,13 +360,13 @@ const AWC_MASTER_DATA = [
     "awc11": "19340120508"
   },
   {
-    "sl": 89,
-    "awcCode": "45",
+    "sl": 93,
+    "awcCode": "41",
     "sector": "JOYPUR (05)",
-    "aww": "SUPRIYA MUKHERJEE",
-    "presentCharge": "Main",
-    "awcName": "JOYPUR NAMOPARA",
-    "awc11": "19340120509"
+    "aww": "BUNU DUTTA",
+    "presentCharge": "Addl.",
+    "awcName": "GHUNIAPARA",
+    "awc11": "19340120513"
   },
   {
     "sl": 90,
@@ -828,130 +396,13 @@ const AWC_MASTER_DATA = [
     "awc11": "19340120512"
   },
   {
-    "sl": 93,
-    "awcCode": "41",
+    "sl": 89,
+    "awcCode": "45",
     "sector": "JOYPUR (05)",
-    "aww": "BUNU DUTTA",
-    "presentCharge": "Addl.",
-    "awcName": "GHUNIAPARA",
-    "awc11": "19340120513"
-  },
-  {
-    "sl": 94,
-    "awcCode": "83",
-    "sector": "JOYPUR (05)",
-    "aww": "KALOMONI MAHATO",
+    "aww": "SUPRIYA MUKHERJEE",
     "presentCharge": "Main",
-    "awcName": "PARGA",
-    "awc11": "19340120514"
-  },
-  {
-    "sl": 95,
-    "awcCode": "84",
-    "sector": "JOYPUR (05)",
-    "aww": "BABY CHANDRA",
-    "presentCharge": "Main",
-    "awcName": "DHABANI",
-    "awc11": "19340120515"
-  },
-  {
-    "sl": 96,
-    "awcCode": "104",
-    "sector": "JOYPUR (05)",
-    "aww": "ANITA MAHATO",
-    "presentCharge": "Main",
-    "awcName": "KHEDATANR",
-    "awc11": "19340120516"
-  },
-  {
-    "sl": 97,
-    "awcCode": "102",
-    "sector": "JOYPUR (05)",
-    "aww": "JABA RAJWER",
-    "presentCharge": "Main",
-    "awcName": "GOWALADIH",
-    "awc11": "19340120517"
-  },
-  {
-    "sl": 98,
-    "awcCode": "101",
-    "sector": "JOYPUR (05)",
-    "aww": "APARNA KAYAL",
-    "presentCharge": "Main",
-    "awcName": "SIMULTANR",
-    "awc11": "19340120518"
-  },
-  {
-    "sl": 99,
-    "awcCode": "103",
-    "sector": "JOYPUR (05)",
-    "aww": "GEETA GORAIN",
-    "presentCharge": "Main",
-    "awcName": "URDU BANGLA",
-    "awc11": "19340120519"
-  },
-  {
-    "sl": 100,
-    "awcCode": "145",
-    "sector": "JOYPUR (05)",
-    "aww": "SANAKA RAJWER",
-    "presentCharge": "Main",
-    "awcName": "BARBENDYA NEW PRY",
-    "awc11": "19340120520"
-  },
-  {
-    "sl": 101,
-    "awcCode": "146",
-    "sector": "JOYPUR (05)",
-    "aww": "RIYA HAZRA",
-    "presentCharge": "Main",
-    "awcName": "MANDAPDIH",
-    "awc11": "19340120521"
-  },
-  {
-    "sl": 102,
-    "awcCode": "147",
-    "sector": "JOYPUR (05)",
-    "aww": "GEETA GORAIN",
-    "presentCharge": "Addl.",
-    "awcName": "CHATIPARA MINORITY",
-    "awc11": "19340120522"
-  },
-  {
-    "sl": 103,
-    "awcCode": "148",
-    "sector": "JOYPUR (05)",
-    "aww": "SANGHAMITRA BAURI",
-    "presentCharge": "Main",
-    "awcName": "JOYPUR TALTALA",
-    "awc11": "19340120523"
-  },
-  {
-    "sl": 104,
-    "awcCode": "150",
-    "sector": "JOYPUR (05)",
-    "aww": "USHA RAJWAR",
-    "presentCharge": "Main",
-    "awcName": "JOYPUR M PARA",
-    "awc11": "19340120524"
-  },
-  {
-    "sl": 105,
-    "awcCode": "149",
-    "sector": "JOYPUR (05)",
-    "aww": "MOUSUMI DUTTA",
-    "presentCharge": "Main",
-    "awcName": "BAGTIKULI",
-    "awc11": "19340120525"
-  },
-  {
-    "sl": 106,
-    "awcCode": "151",
-    "sector": "JOYPUR (05)",
-    "aww": "BINDU DAS",
-    "presentCharge": "Main",
-    "awcName": "BAIDHET",
-    "awc11": "19340120526"
+    "awcName": "JOYPUR NAMOPARA",
+    "awc11": "19340120509"
   },
   {
     "sl": 107,
@@ -1053,132 +504,6 @@ const AWC_MASTER_DATA = [
     "awc11": "19340120611"
   },
   {
-    "sl": 118,
-    "awcCode": "85",
-    "sector": "MUKUNDAPUR (06)",
-    "aww": "MANJURA MAHATO",
-    "presentCharge": "Main",
-    "awcName": "PRATAPPUR",
-    "awc11": "19340120612"
-  },
-  {
-    "sl": 119,
-    "awcCode": "86",
-    "sector": "MUKUNDAPUR (06)",
-    "aww": "UTTARA MAHATO",
-    "presentCharge": "Main",
-    "awcName": "KULARA",
-    "awc11": "19340120613"
-  },
-  {
-    "sl": 120,
-    "awcCode": "105",
-    "sector": "MUKUNDAPUR (06)",
-    "aww": "SHIBANI MUKHERJEE",
-    "presentCharge": "Main",
-    "awcName": "CHITAHI",
-    "awc11": "19340120614"
-  },
-  {
-    "sl": 121,
-    "awcCode": "106",
-    "sector": "MUKUNDAPUR (06)",
-    "aww": "NARAYANI DEWASI",
-    "presentCharge": "Main",
-    "awcName": "KAMUKHAP",
-    "awc11": "19340120615"
-  },
-  {
-    "sl": 122,
-    "awcCode": "121",
-    "sector": "MUKUNDAPUR (06)",
-    "aww": "MANJU BESRA",
-    "presentCharge": "Main",
-    "awcName": "LITIYADI",
-    "awc11": "19340120616"
-  },
-  {
-    "sl": 123,
-    "awcCode": "107",
-    "sector": "MUKUNDAPUR (06)",
-    "aww": "PURNIMA KARMAKAR",
-    "presentCharge": "Main",
-    "awcName": "SREERAMPUR HARIJON",
-    "awc11": "19340120617"
-  },
-  {
-    "sl": 124,
-    "awcCode": "120",
-    "sector": "MUKUNDAPUR (06)",
-    "aww": "SUMANA MAHATO",
-    "presentCharge": "Main",
-    "awcName": "JAHAJPUR NAMOPARA",
-    "awc11": "19340120618"
-  },
-  {
-    "sl": 125,
-    "awcCode": "152",
-    "sector": "MUKUNDAPUR (06)",
-    "aww": "PRATIMA BAURI",
-    "presentCharge": "Main",
-    "awcName": "MUKUNDAPUR NAMOPARA",
-    "awc11": "19340120619"
-  },
-  {
-    "sl": 126,
-    "awcCode": "153",
-    "sector": "MUKUNDAPUR (06)",
-    "aww": "SONALI CHATTARAJ",
-    "presentCharge": "Main",
-    "awcName": "MUKUNDAPUR BAURIPARA",
-    "awc11": "19340120620"
-  },
-  {
-    "sl": 127,
-    "awcCode": "154",
-    "sector": "MUKUNDAPUR (06)",
-    "aww": "PRATIVA MAHATO",
-    "presentCharge": "Main",
-    "awcName": "DUMURDI",
-    "awc11": "19340120621"
-  },
-  {
-    "sl": 128,
-    "awcCode": "155",
-    "sector": "MUKUNDAPUR (06)",
-    "aww": "SANDHYA MAHATO",
-    "presentCharge": "Main",
-    "awcName": "BANDHDIH GHAGRI",
-    "awc11": "19340120622"
-  },
-  {
-    "sl": 129,
-    "awcCode": "156",
-    "sector": "MUKUNDAPUR (06)",
-    "aww": "SAHACHARI MAHATO",
-    "presentCharge": "Main",
-    "awcName": "MIRDI",
-    "awc11": "19340120623"
-  },
-  {
-    "sl": 130,
-    "awcCode": "157",
-    "sector": "MUKUNDAPUR (06)",
-    "aww": "NAMITA MAHATO",
-    "presentCharge": "Main",
-    "awcName": "BANDHDIH SRIRAMPUR",
-    "awc11": "19340120624"
-  },
-  {
-    "sl": 131,
-    "awcCode": "158",
-    "sector": "MUKUNDAPUR (06)",
-    "aww": "SANDHYA RANI MAHATO",
-    "presentCharge": "Addl.",
-    "awcName": "KHAERTANR",
-    "awc11": "19340120625"
-  },
-  {
     "sl": 132,
     "awcCode": "57",
     "sector": "UPARKAHAN (07)",
@@ -1224,6 +549,15 @@ const AWC_MASTER_DATA = [
     "awc11": "19340120705"
   },
   {
+    "sl": 144,
+    "awcCode": "62",
+    "sector": "UPARKAHAN (07)",
+    "aww": "PRAMILA MAHATO",
+    "presentCharge": "Main",
+    "awcName": "CHAPAITANR",
+    "awc11": "19340120713"
+  },
+  {
     "sl": 137,
     "awcCode": "63",
     "sector": "UPARKAHAN (07)",
@@ -1258,114 +592,6 @@ const AWC_MASTER_DATA = [
     "presentCharge": "Main",
     "awcName": "NARANPUR",
     "awc11": "19340120709"
-  },
-  {
-    "sl": 141,
-    "awcCode": "87",
-    "sector": "UPARKAHAN (07)",
-    "aww": "ARATI MAHATO",
-    "presentCharge": "Main",
-    "awcName": "UPARKAHAN-2",
-    "awc11": "19340120710"
-  },
-  {
-    "sl": 142,
-    "awcCode": "88",
-    "sector": "UPARKAHAN (07)",
-    "aww": "JAMUNA MAHATO",
-    "presentCharge": "Main",
-    "awcName": "RANGUNITANR",
-    "awc11": "19340120711"
-  },
-  {
-    "sl": 143,
-    "awcCode": "109",
-    "sector": "UPARKAHAN (07)",
-    "aww": "MANJU ROY",
-    "presentCharge": "Main",
-    "awcName": "BHELAIDIH",
-    "awc11": "19340120712"
-  },
-  {
-    "sl": 144,
-    "awcCode": "62",
-    "sector": "UPARKAHAN (07)",
-    "aww": "PRAMILA MAHATO",
-    "presentCharge": "Main",
-    "awcName": "CHAPAITANR",
-    "awc11": "19340120713"
-  },
-  {
-    "sl": 145,
-    "awcCode": "110",
-    "sector": "UPARKAHAN (07)",
-    "aww": "SUNILA MAHATO",
-    "presentCharge": "Main",
-    "awcName": "JABKADI HETKAHAN",
-    "awc11": "19340120714"
-  },
-  {
-    "sl": 146,
-    "awcCode": "108",
-    "sector": "UPARKAHAN (07)",
-    "aww": "SWAPNA MAHATO",
-    "presentCharge": "Main",
-    "awcName": "JARITANR",
-    "awc11": "19340120715"
-  },
-  {
-    "sl": 147,
-    "awcCode": "159",
-    "sector": "UPARKAHAN (07)",
-    "aww": "NEPURA MAHATO",
-    "presentCharge": "Main",
-    "awcName": "BADHDIH",
-    "awc11": "19340120716"
-  },
-  {
-    "sl": 148,
-    "awcCode": "160",
-    "sector": "UPARKAHAN (07)",
-    "aww": "GANDHARI MAHATO",
-    "presentCharge": "Main",
-    "awcName": "MANIPUR",
-    "awc11": "19340120717"
-  },
-  {
-    "sl": 149,
-    "awcCode": "161",
-    "sector": "UPARKAHAN (07)",
-    "aww": "CHARUBALA MAHATO",
-    "presentCharge": "Addl.",
-    "awcName": "KUMARPARA",
-    "awc11": "19340120718"
-  },
-  {
-    "sl": 150,
-    "awcCode": "162",
-    "sector": "UPARKAHAN (07)",
-    "aww": "SARATHI RUHIDAS",
-    "presentCharge": "Main",
-    "awcName": "GHANUKDIH",
-    "awc11": "19340120719"
-  },
-  {
-    "sl": 151,
-    "awcCode": "163",
-    "sector": "UPARKAHAN (07)",
-    "aww": "LATIKA MAHATO",
-    "presentCharge": "Main",
-    "awcName": "PALANJA NAMOPARA",
-    "awc11": "19340120720"
-  },
-  {
-    "sl": 152,
-    "awcCode": "173",
-    "sector": "UPARKAHAN (07)",
-    "aww": "MAYAMAYEE MAHATO",
-    "presentCharge": "Main",
-    "awcName": "UPARKAHAN NAMOPARA",
-    "awc11": "19340120721"
   },
   {
     "sl": 153,
@@ -1449,6 +675,123 @@ const AWC_MASTER_DATA = [
     "awc11": "19340120809"
   },
   {
+    "sl": 9,
+    "awcCode": "76",
+    "sector": "SIDHI-JAMRA (01)",
+    "aww": "SABITA RAJWAR",
+    "presentCharge": "Addl.",
+    "awcName": "LAYADIH",
+    "awc11": "19340120109"
+  },
+  {
+    "sl": 26,
+    "awcCode": "77",
+    "sector": "ROPO (02)",
+    "aww": "UMA ROY",
+    "presentCharge": "Main",
+    "awcName": "RAREKACHA",
+    "awc11": "19340120206"
+  },
+  {
+    "sl": 46,
+    "awcCode": "78",
+    "sector": "PUNDAG (03)",
+    "aww": "MALATI MAHATO",
+    "presentCharge": "Main",
+    "awcName": "SINGHGHAGRA",
+    "awc11": "19340120306"
+  },
+  {
+    "sl": 47,
+    "awcCode": "79",
+    "sector": "PUNDAG (03)",
+    "aww": "LATIKA MAHATO",
+    "presentCharge": "Main",
+    "awcName": "SAHAJANANDA ASHRAM",
+    "awc11": "19340120307"
+  },
+  {
+    "sl": 48,
+    "awcCode": "80",
+    "sector": "PUNDAG (03)",
+    "aww": "SABITA HEMBRAM",
+    "presentCharge": "Main",
+    "awcName": "PIRI",
+    "awc11": "19340120308"
+  },
+  {
+    "sl": 69,
+    "awcCode": "81",
+    "sector": "GHAGHRA (04)",
+    "aww": "SHIKHA MAHATO",
+    "presentCharge": "Main",
+    "awcName": "KOSHANGI",
+    "awc11": "19340120410"
+  },
+  {
+    "sl": 70,
+    "awcCode": "82",
+    "sector": "GHAGHRA (04)",
+    "aww": "DIPALI MAHATO",
+    "presentCharge": "Main",
+    "awcName": "KAWAHARA",
+    "awc11": "19340120411"
+  },
+  {
+    "sl": 94,
+    "awcCode": "83",
+    "sector": "JOYPUR (05)",
+    "aww": "KALOMONI MAHATO",
+    "presentCharge": "Main",
+    "awcName": "PARGA",
+    "awc11": "19340120514"
+  },
+  {
+    "sl": 95,
+    "awcCode": "84",
+    "sector": "JOYPUR (05)",
+    "aww": "BABY CHANDRA",
+    "presentCharge": "Main",
+    "awcName": "DHABANI",
+    "awc11": "19340120515"
+  },
+  {
+    "sl": 118,
+    "awcCode": "85",
+    "sector": "MUKUNDAPUR (06)",
+    "aww": "MANJURA MAHATO",
+    "presentCharge": "Main",
+    "awcName": "PRATAPPUR",
+    "awc11": "19340120612"
+  },
+  {
+    "sl": 119,
+    "awcCode": "86",
+    "sector": "MUKUNDAPUR (06)",
+    "aww": "UTTARA MAHATO",
+    "presentCharge": "Main",
+    "awcName": "KULARA",
+    "awc11": "19340120613"
+  },
+  {
+    "sl": 141,
+    "awcCode": "87",
+    "sector": "UPARKAHAN (07)",
+    "aww": "ARATI MAHATO",
+    "presentCharge": "Main",
+    "awcName": "UPARKAHAN-2",
+    "awc11": "19340120710"
+  },
+  {
+    "sl": 142,
+    "awcCode": "88",
+    "sector": "UPARKAHAN (07)",
+    "aww": "JAMUNA MAHATO",
+    "presentCharge": "Main",
+    "awcName": "RANGUNITANR",
+    "awc11": "19340120711"
+  },
+  {
     "sl": 162,
     "awcCode": "89",
     "sector": "BARAGRAM (08)",
@@ -1476,6 +819,177 @@ const AWC_MASTER_DATA = [
     "awc11": "19340120812"
   },
   {
+    "sl": 10,
+    "awcCode": "92",
+    "sector": "SIDHI-JAMRA (01)",
+    "aww": "SHIBANI MITRA MAJUMDER",
+    "presentCharge": "Main",
+    "awcName": "NARANDIH DHDKIDI",
+    "awc11": "19340120110"
+  },
+  {
+    "sl": 12,
+    "awcCode": "93",
+    "sector": "SIDHI-JAMRA (01)",
+    "aww": "PRATIMA MAHATO",
+    "presentCharge": "Main",
+    "awcName": "DHUMADIH",
+    "awc11": "19340120112"
+  },
+  {
+    "sl": 22,
+    "awcCode": "94",
+    "sector": "ROPO (02)",
+    "aww": "RADHIBALA MAHATO",
+    "presentCharge": "Main",
+    "awcName": "DAMRU-2",
+    "awc11": "19340120202"
+  },
+  {
+    "sl": 13,
+    "awcCode": "95",
+    "sector": "SIDHI-JAMRA (01)",
+    "aww": "BHABANI MAHATO",
+    "presentCharge": "Main",
+    "awcName": "BAIJANATHDIH",
+    "awc11": "19340120113"
+  },
+  {
+    "sl": 38,
+    "awcCode": "96",
+    "sector": "ROPO (02)",
+    "aww": "SHIBANI KISKU",
+    "presentCharge": "Addl.",
+    "awcName": "KHERGORA",
+    "awc11": "19340120218"
+  },
+  {
+    "sl": 49,
+    "awcCode": "97",
+    "sector": "PUNDAG (03)",
+    "aww": "DASHAMI MAHATO",
+    "presentCharge": "Main",
+    "awcName": "SHALAGRAM",
+    "awc11": "19340120309"
+  },
+  {
+    "sl": 50,
+    "awcCode": "98",
+    "sector": "PUNDAG (03)",
+    "aww": "KSHAMA MUKHERJEE",
+    "presentCharge": "Main",
+    "awcName": "BAGLATA",
+    "awc11": "19340120310"
+  },
+  {
+    "sl": 71,
+    "awcCode": "99",
+    "sector": "GHAGHRA (04)",
+    "aww": "CHANDANA MODAK",
+    "presentCharge": "Addl.",
+    "awcName": "UDAYPUR",
+    "awc11": "19340120412"
+  },
+  {
+    "sl": 72,
+    "awcCode": "100",
+    "sector": "GHAGHRA (04)",
+    "aww": "RADHIKA KUMAR",
+    "presentCharge": "Addl.",
+    "awcName": "DIMDIHA",
+    "awc11": "19340120413"
+  },
+  {
+    "sl": 98,
+    "awcCode": "101",
+    "sector": "JOYPUR (05)",
+    "aww": "APARNA KAYAL",
+    "presentCharge": "Main",
+    "awcName": "SIMULTANR",
+    "awc11": "19340120518"
+  },
+  {
+    "sl": 97,
+    "awcCode": "102",
+    "sector": "JOYPUR (05)",
+    "aww": "JABA RAJWER",
+    "presentCharge": "Main",
+    "awcName": "GOWALADIH",
+    "awc11": "19340120517"
+  },
+  {
+    "sl": 99,
+    "awcCode": "103",
+    "sector": "JOYPUR (05)",
+    "aww": "GEETA GORAIN",
+    "presentCharge": "Main",
+    "awcName": "URDU BANGLA",
+    "awc11": "19340120519"
+  },
+  {
+    "sl": 96,
+    "awcCode": "104",
+    "sector": "JOYPUR (05)",
+    "aww": "ANITA MAHATO",
+    "presentCharge": "Main",
+    "awcName": "KHEDATANR",
+    "awc11": "19340120516"
+  },
+  {
+    "sl": 120,
+    "awcCode": "105",
+    "sector": "MUKUNDAPUR (06)",
+    "aww": "SHIBANI MUKHERJEE",
+    "presentCharge": "Main",
+    "awcName": "CHITAHI",
+    "awc11": "19340120614"
+  },
+  {
+    "sl": 121,
+    "awcCode": "106",
+    "sector": "MUKUNDAPUR (06)",
+    "aww": "NARAYANI DEWASI",
+    "presentCharge": "Main",
+    "awcName": "KAMUKHAP",
+    "awc11": "19340120615"
+  },
+  {
+    "sl": 123,
+    "awcCode": "107",
+    "sector": "MUKUNDAPUR (06)",
+    "aww": "PURNIMA KARMAKAR",
+    "presentCharge": "Main",
+    "awcName": "SREERAMPUR HARIJON",
+    "awc11": "19340120617"
+  },
+  {
+    "sl": 146,
+    "awcCode": "108",
+    "sector": "UPARKAHAN (07)",
+    "aww": "SWAPNA MAHATO",
+    "presentCharge": "Main",
+    "awcName": "JARITANR",
+    "awc11": "19340120715"
+  },
+  {
+    "sl": 143,
+    "awcCode": "109",
+    "sector": "UPARKAHAN (07)",
+    "aww": "MANJU ROY",
+    "presentCharge": "Main",
+    "awcName": "BHELAIDIH",
+    "awc11": "19340120712"
+  },
+  {
+    "sl": 145,
+    "awcCode": "110",
+    "sector": "UPARKAHAN (07)",
+    "aww": "SUNILA MAHATO",
+    "presentCharge": "Main",
+    "awcName": "JABKADI HETKAHAN",
+    "awc11": "19340120714"
+  },
+  {
     "sl": 165,
     "awcCode": "111",
     "sector": "BARAGRAM (08)",
@@ -1483,6 +997,96 @@ const AWC_MASTER_DATA = [
     "presentCharge": "Main",
     "awcName": "MANAKCHITA",
     "awc11": "19340120813"
+  },
+  {
+    "sl": 167,
+    "awcCode": "112",
+    "sector": "BARAGRAM (08)",
+    "aww": "BINATA BAURI",
+    "presentCharge": "Main",
+    "awcName": "SELANI",
+    "awc11": "19340120815"
+  },
+  {
+    "sl": 27,
+    "awcCode": "113",
+    "sector": "ROPO (02)",
+    "aww": "BABY CHANDRA",
+    "presentCharge": "Addl.",
+    "awcName": "DAMBERATANR",
+    "awc11": "19340120207"
+  },
+  {
+    "sl": 11,
+    "awcCode": "114",
+    "sector": "SIDHI-JAMRA (01)",
+    "aww": "JOSHODA GOPE",
+    "presentCharge": "Main",
+    "awcName": "KAKARA MUSLIMPARA",
+    "awc11": "19340120111"
+  },
+  {
+    "sl": 51,
+    "awcCode": "115",
+    "sector": "PUNDAG (03)",
+    "aww": "NILIMA CHATTARAJ",
+    "presentCharge": "Addl.",
+    "awcName": "BHAGUDIH",
+    "awc11": "19340120311"
+  },
+  {
+    "sl": 37,
+    "awcCode": "116",
+    "sector": "ROPO (02)",
+    "aww": "SHIBANI KISKU",
+    "presentCharge": "Main",
+    "awcName": "ASHANIYA",
+    "awc11": "19340120217"
+  },
+  {
+    "sl": 52,
+    "awcCode": "117",
+    "sector": "PUNDAG (03)",
+    "aww": "KALYANI MAHATAO",
+    "presentCharge": "Addl.",
+    "awcName": "CHHAKUDIH",
+    "awc11": "19340120312"
+  },
+  {
+    "sl": 73,
+    "awcCode": "118",
+    "sector": "GHAGHRA (04)",
+    "aww": "BABLI GORAIN",
+    "presentCharge": "Main",
+    "awcName": "SUSNIDI N PARA",
+    "awc11": "19340120414"
+  },
+  {
+    "sl": 74,
+    "awcCode": "119",
+    "sector": "GHAGHRA (04)",
+    "aww": "KABITA GOPE",
+    "presentCharge": "Main",
+    "awcName": "KALIKAPUR",
+    "awc11": "19340120415"
+  },
+  {
+    "sl": 124,
+    "awcCode": "120",
+    "sector": "MUKUNDAPUR (06)",
+    "aww": "SUMANA MAHATO",
+    "presentCharge": "Main",
+    "awcName": "JAHAJPUR NAMOPARA",
+    "awc11": "19340120618"
+  },
+  {
+    "sl": 122,
+    "awcCode": "121",
+    "sector": "MUKUNDAPUR (06)",
+    "aww": "MANJU BESRA",
+    "presentCharge": "Main",
+    "awcName": "LITIYADI",
+    "awc11": "19340120616"
   },
   {
     "sl": 166,
@@ -1494,13 +1098,373 @@ const AWC_MASTER_DATA = [
     "awc11": "19340120814"
   },
   {
-    "sl": 167,
-    "awcCode": "112",
-    "sector": "BARAGRAM (08)",
-    "aww": "BINATA BAURI",
+    "sl": 17,
+    "awcCode": "123",
+    "sector": "SIDHI-JAMRA (01)",
+    "aww": "KOUSHALYA DAS",
     "presentCharge": "Main",
-    "awcName": "SELANI",
-    "awc11": "19340120815"
+    "awcName": "BABUDIH",
+    "awc11": "19340120117"
+  },
+  {
+    "sl": 16,
+    "awcCode": "124",
+    "sector": "SIDHI-JAMRA (01)",
+    "aww": "MEENA KEOT",
+    "presentCharge": "Main",
+    "awcName": "JELIADIH",
+    "awc11": "19340120116"
+  },
+  {
+    "sl": 18,
+    "awcCode": "125",
+    "sector": "SIDHI-JAMRA (01)",
+    "aww": "PUSPABALA MAHATO",
+    "presentCharge": "Main",
+    "awcName": "SIDHI DURGAMELA",
+    "awc11": "19340120118"
+  },
+  {
+    "sl": 15,
+    "awcCode": "126",
+    "sector": "SIDHI-JAMRA (01)",
+    "aww": "SABITA RAJWER",
+    "presentCharge": "Main",
+    "awcName": "BALITANR",
+    "awc11": "19340120115"
+  },
+  {
+    "sl": 14,
+    "awcCode": "127",
+    "sector": "SIDHI-JAMRA (01)",
+    "aww": "SUMERA KHATUN",
+    "presentCharge": "Main",
+    "awcName": "JAMRA MASJIDKULI",
+    "awc11": "19340120114"
+  },
+  {
+    "sl": 28,
+    "awcCode": "128",
+    "sector": "ROPO (02)",
+    "aww": "BHARATI SINGH MAHATO",
+    "presentCharge": "Addl.",
+    "awcName": "BHADUDIH M PARA",
+    "awc11": "19340120208"
+  },
+  {
+    "sl": 19,
+    "awcCode": "129",
+    "sector": "SIDHI-JAMRA (01)",
+    "aww": "UMA ROY",
+    "presentCharge": "Addl.",
+    "awcName": "KARKARA MINORITY",
+    "awc11": "19340120119"
+  },
+  {
+    "sl": 36,
+    "awcCode": "130",
+    "sector": "ROPO (02)",
+    "aww": "RUPALI CHTTARAJ",
+    "presentCharge": "Main",
+    "awcName": "BARAMALKA",
+    "awc11": "19340120216"
+  },
+  {
+    "sl": 39,
+    "awcCode": "131",
+    "sector": "ROPO (02)",
+    "aww": "JAYANTI MAHATO",
+    "presentCharge": "Main",
+    "awcName": "BALI M PARA",
+    "awc11": "19340120219"
+  },
+  {
+    "sl": 34,
+    "awcCode": "132",
+    "sector": "ROPO (02)",
+    "aww": "MINAKSHI MAHATO",
+    "presentCharge": "Main",
+    "awcName": "ROPO M PARA",
+    "awc11": "19340120214"
+  },
+  {
+    "sl": 35,
+    "awcCode": "133",
+    "sector": "ROPO (02)",
+    "aww": "TAPATI CHATERJEE",
+    "presentCharge": "Main",
+    "awcName": "KACHAGORA",
+    "awc11": "19340120215"
+  },
+  {
+    "sl": 53,
+    "awcCode": "134",
+    "sector": "PUNDAG (03)",
+    "aww": "KANIKA MAHATO",
+    "presentCharge": "Addl.",
+    "awcName": "PUNDAG BASTI",
+    "awc11": "19340120313"
+  },
+  {
+    "sl": 54,
+    "awcCode": "135",
+    "sector": "PUNDAG (03)",
+    "aww": "BELARANI MAHATO",
+    "presentCharge": "Main",
+    "awcName": "PALASHDIH",
+    "awc11": "19340120314"
+  },
+  {
+    "sl": 55,
+    "awcCode": "136",
+    "sector": "PUNDAG (03)",
+    "aww": "ALOKA MAHATO",
+    "presentCharge": "Main",
+    "awcName": "BADHADIH",
+    "awc11": "19340120315"
+  },
+  {
+    "sl": 56,
+    "awcCode": "137",
+    "sector": "PUNDAG (03)",
+    "aww": "MALATI MAHATO",
+    "presentCharge": "Main",
+    "awcName": "SINGH GHAGRA MAJHIPARA",
+    "awc11": "19340120316"
+  },
+  {
+    "sl": 57,
+    "awcCode": "138",
+    "sector": "PUNDAG (03)",
+    "aww": "NILIMA CHATTARAJ",
+    "presentCharge": "Main",
+    "awcName": "DARIKURI MAJHIPARA",
+    "awc11": "19340120317"
+  },
+  {
+    "sl": 75,
+    "awcCode": "139",
+    "sector": "GHAGHRA (04)",
+    "aww": "CHANDANA MODAK",
+    "presentCharge": "Main",
+    "awcName": "BANSHGARH",
+    "awc11": "19340120416"
+  },
+  {
+    "sl": 76,
+    "awcCode": "140",
+    "sector": "GHAGHRA (04)",
+    "aww": "PANCHAMI MAHATO",
+    "presentCharge": "Main",
+    "awcName": "SIMULTANR M PARA",
+    "awc11": "19340120417"
+  },
+  {
+    "sl": 77,
+    "awcCode": "141",
+    "sector": "GHAGHRA (04)",
+    "aww": "BANANI DAS",
+    "presentCharge": "Main",
+    "awcName": "HINJARI",
+    "awc11": "19340120418"
+  },
+  {
+    "sl": 78,
+    "awcCode": "142",
+    "sector": "GHAGHRA (04)",
+    "aww": "BABLI GORAIN",
+    "presentCharge": "Addl.",
+    "awcName": "RAMPUR",
+    "awc11": "19340120419"
+  },
+  {
+    "sl": 59,
+    "awcCode": "143",
+    "sector": "PUNDAG (03)",
+    "aww": "SAKUNTALA MAHATO",
+    "presentCharge": "Main",
+    "awcName": "KALYANPUR",
+    "awc11": "19340120319"
+  },
+  {
+    "sl": 79,
+    "awcCode": "144",
+    "sector": "GHAGHRA (04)",
+    "aww": "ABALA MAHATO",
+    "presentCharge": "Main",
+    "awcName": "DAHIKURI",
+    "awc11": "19340120420"
+  },
+  {
+    "sl": 100,
+    "awcCode": "145",
+    "sector": "JOYPUR (05)",
+    "aww": "SANAKA RAJWER",
+    "presentCharge": "Main",
+    "awcName": "BARBENDYA NEW PRY",
+    "awc11": "19340120520"
+  },
+  {
+    "sl": 101,
+    "awcCode": "146",
+    "sector": "JOYPUR (05)",
+    "aww": "RIYA HAZRA",
+    "presentCharge": "Main",
+    "awcName": "MANDAPDIH",
+    "awc11": "19340120521"
+  },
+  {
+    "sl": 102,
+    "awcCode": "147",
+    "sector": "JOYPUR (05)",
+    "aww": "GEETA GORAIN",
+    "presentCharge": "Addl.",
+    "awcName": "CHATIPARA MINORITY",
+    "awc11": "19340120522"
+  },
+  {
+    "sl": 103,
+    "awcCode": "148",
+    "sector": "JOYPUR (05)",
+    "aww": "SANGHAMITRA BAURI",
+    "presentCharge": "Main",
+    "awcName": "JOYPUR TALTALA",
+    "awc11": "19340120523"
+  },
+  {
+    "sl": 105,
+    "awcCode": "149",
+    "sector": "JOYPUR (05)",
+    "aww": "MOUSUMI DUTTA",
+    "presentCharge": "Main",
+    "awcName": "BAGTIKULI",
+    "awc11": "19340120525"
+  },
+  {
+    "sl": 104,
+    "awcCode": "150",
+    "sector": "JOYPUR (05)",
+    "aww": "USHA RAJWAR",
+    "presentCharge": "Main",
+    "awcName": "JOYPUR M PARA",
+    "awc11": "19340120524"
+  },
+  {
+    "sl": 106,
+    "awcCode": "151",
+    "sector": "JOYPUR (05)",
+    "aww": "BINDU DAS",
+    "presentCharge": "Main",
+    "awcName": "BAIDHET",
+    "awc11": "19340120526"
+  },
+  {
+    "sl": 125,
+    "awcCode": "152",
+    "sector": "MUKUNDAPUR (06)",
+    "aww": "PRATIMA BAURI",
+    "presentCharge": "Main",
+    "awcName": "MUKUNDAPUR NAMOPARA",
+    "awc11": "19340120619"
+  },
+  {
+    "sl": 126,
+    "awcCode": "153",
+    "sector": "MUKUNDAPUR (06)",
+    "aww": "SONALI CHATTARAJ",
+    "presentCharge": "Main",
+    "awcName": "MUKUNDAPUR BAURIPARA",
+    "awc11": "19340120620"
+  },
+  {
+    "sl": 127,
+    "awcCode": "154",
+    "sector": "MUKUNDAPUR (06)",
+    "aww": "PRATIVA MAHATO",
+    "presentCharge": "Main",
+    "awcName": "DUMURDI",
+    "awc11": "19340120621"
+  },
+  {
+    "sl": 128,
+    "awcCode": "155",
+    "sector": "MUKUNDAPUR (06)",
+    "aww": "SANDHYA MAHATO",
+    "presentCharge": "Main",
+    "awcName": "BANDHDIH GHAGRI",
+    "awc11": "19340120622"
+  },
+  {
+    "sl": 129,
+    "awcCode": "156",
+    "sector": "MUKUNDAPUR (06)",
+    "aww": "SAHACHARI MAHATO",
+    "presentCharge": "Main",
+    "awcName": "MIRDI",
+    "awc11": "19340120623"
+  },
+  {
+    "sl": 130,
+    "awcCode": "157",
+    "sector": "MUKUNDAPUR (06)",
+    "aww": "NAMITA MAHATO",
+    "presentCharge": "Main",
+    "awcName": "BANDHDIH SRIRAMPUR",
+    "awc11": "19340120624"
+  },
+  {
+    "sl": 131,
+    "awcCode": "158",
+    "sector": "MUKUNDAPUR (06)",
+    "aww": "SANDHYA RANI MAHATO",
+    "presentCharge": "Addl.",
+    "awcName": "KHAERTANR",
+    "awc11": "19340120625"
+  },
+  {
+    "sl": 147,
+    "awcCode": "159",
+    "sector": "UPARKAHAN (07)",
+    "aww": "NEPURA MAHATO",
+    "presentCharge": "Main",
+    "awcName": "BADHDIH",
+    "awc11": "19340120716"
+  },
+  {
+    "sl": 148,
+    "awcCode": "160",
+    "sector": "UPARKAHAN (07)",
+    "aww": "GANDHARI MAHATO",
+    "presentCharge": "Main",
+    "awcName": "MANIPUR",
+    "awc11": "19340120717"
+  },
+  {
+    "sl": 149,
+    "awcCode": "161",
+    "sector": "UPARKAHAN (07)",
+    "aww": "CHARUBALA MAHATO",
+    "presentCharge": "Addl.",
+    "awcName": "KUMARPARA",
+    "awc11": "19340120718"
+  },
+  {
+    "sl": 150,
+    "awcCode": "162",
+    "sector": "UPARKAHAN (07)",
+    "aww": "SARATHI RUHIDAS",
+    "presentCharge": "Main",
+    "awcName": "GHANUKDIH",
+    "awc11": "19340120719"
+  },
+  {
+    "sl": 151,
+    "awcCode": "163",
+    "sector": "UPARKAHAN (07)",
+    "aww": "LATIKA MAHATO",
+    "presentCharge": "Main",
+    "awcName": "PALANJA NAMOPARA",
+    "awc11": "19340120720"
   },
   {
     "sl": 168,
@@ -1555,6 +1519,42 @@ const AWC_MASTER_DATA = [
     "presentCharge": "Main",
     "awcName": "PARBADDI BARODIH",
     "awc11": "19340120821"
+  },
+  {
+    "sl": 20,
+    "awcCode": "170",
+    "sector": "SIDHI-JAMRA (01)",
+    "aww": "PRATIMA MAHATO",
+    "presentCharge": "Addl.",
+    "awcName": "KARKARA-5",
+    "awc11": "19340120120"
+  },
+  {
+    "sl": 40,
+    "awcCode": "171",
+    "sector": "ROPO (02)",
+    "aww": "ANITA MAHATO",
+    "presentCharge": "Addl.",
+    "awcName": "ROPO MUSLIM PARADIH",
+    "awc11": "19340120220"
+  },
+  {
+    "sl": 80,
+    "awcCode": "172",
+    "sector": "GHAGHRA (04)",
+    "aww": "KABITA SARKAR",
+    "presentCharge": "Addl.",
+    "awcName": "GARIATARH",
+    "awc11": "19340120421"
+  },
+  {
+    "sl": 152,
+    "awcCode": "173",
+    "sector": "UPARKAHAN (07)",
+    "aww": "MAYAMAYEE MAHATO",
+    "presentCharge": "Main",
+    "awcName": "UPARKAHAN NAMOPARA",
+    "awc11": "19340120721"
   },
   {
     "sl": 174,

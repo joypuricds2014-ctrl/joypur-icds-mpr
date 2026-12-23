@@ -15,7 +15,7 @@ const FORM_SECTIONS = [
         "colLetter": "H",
         "id": "col_H",
         "label": "কেন্দ্রের  বিল্ডিঙের ধরণ (Own / School / Community Building)",
-        "type": "select",
+        "type": "radio",
         "options": [
           "Own",
           "School",
@@ -27,7 +27,7 @@ const FORM_SECTIONS = [
         "colLetter": "I",
         "id": "col_I",
         "label": "কেন্দ্রে জলের ব্যবস্থা (Yes / No )",
-        "type": "select",
+        "type": "radio",
         "options": [
           "Yes",
           "No"
@@ -46,7 +46,7 @@ const FORM_SECTIONS = [
         "colLetter": "K",
         "id": "col_K",
         "label": "টয়লেট  ( Yes / No )",
-        "type": "select",
+        "type": "radio",
         "options": [
           "Yes",
           "No"
@@ -57,7 +57,7 @@ const FORM_SECTIONS = [
         "colLetter": "L",
         "id": "col_L",
         "label": "টয়লেট  ( Funtional  / Not functional )",
-        "type": "select",
+        "type": "radio",
         "options": [
           "Functional",
           "Not functional"
@@ -68,7 +68,7 @@ const FORM_SECTIONS = [
         "colLetter": "M",
         "id": "col_M",
         "label": "কেন্দ্রে  রান্না ঘর  (KITCHEN) (Yes / No)",
-        "type": "select",
+        "type": "radio",
         "options": [
           "Yes",
           "No"
@@ -79,7 +79,7 @@ const FORM_SECTIONS = [
         "colLetter": "N",
         "id": "col_N",
         "label": "স্টোর রুম (STORE ROOM) (Yes / No)",
-        "type": "select",
+        "type": "radio",
         "options": [
           "Yes",
           "No"
@@ -90,7 +90,7 @@ const FORM_SECTIONS = [
         "colLetter": "O",
         "id": "col_O",
         "label": "কেন্দ্রটি যেখানে আছে সেখানে কোন জাতি বেশি আছে  (Gen / ST / SC / OBC )",
-        "type": "select",
+        "type": "radio",
         "options": [
           "Gen",
           "ST",
